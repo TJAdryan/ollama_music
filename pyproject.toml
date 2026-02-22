@@ -1,0 +1,12 @@
+[project]
+name = "reaper-ai"
+version = "0.1.0"
+description = "REAPER + Ollama automation scripts"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
